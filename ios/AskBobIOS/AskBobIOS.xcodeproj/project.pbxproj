@@ -1,0 +1,339 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00100010000000000000001 /* AskBobIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00100000000000000000001 /* AskBobIOSApp.swift */; };
+		A00100030000000000000001 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00100020000000000000001 /* AppModel.swift */; };
+		A00100050000000000000001 /* ChatService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00100040000000000000001 /* ChatService.swift */; };
+		A00100070000000000000001 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00100060000000000000001 /* Models.swift */; };
+		A00100090000000000000001 /* ChatScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00100080000000000000001 /* ChatScreen.swift */; };
+		A00100110000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00100100000000000000001 /* Assets.xcassets */; };
+		A00100130000000000000001 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00100120000000000000001 /* Preview Assets.xcassets */; };
+		A00100300000000000000001 /* BobIcon.imageset in Resources */ = {isa = PBXBuildFile; fileRef = A001002F0000000000000001 /* BobIcon.imageset */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00100000000000000000001 /* AskBobIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskBobIOSApp.swift; sourceTree = "<group>"; };
+		A00100020000000000000001 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A00100040000000000000001 /* ChatService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatService.swift; sourceTree = "<group>"; };
+		A00100060000000000000001 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A00100080000000000000001 /* ChatScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatScreen.swift; sourceTree = "<group>"; };
+		A00100100000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A00100120000000000000001 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A00100140000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A001002F0000000000000001 /* BobIcon.imageset */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = BobIcon.imageset; sourceTree = "<group>"; };
+		A00100160000000000000001 /* AskBobIOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AskBobIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00100180000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00100170000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00100190000000000000001 /* AskBobIOS */,
+				A001001A0000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00100190000000000000001 /* AskBobIOS */ = {
+			isa = PBXGroup;
+			children = (
+				A00100000000000000000001 /* AskBobIOSApp.swift */,
+				A001001B0000000000000001 /* Models */,
+				A001001C0000000000000001 /* Services */,
+				A001001D0000000000000001 /* ViewModels */,
+				A001001E0000000000000001 /* Views */,
+				A00100100000000000000001 /* Assets.xcassets */,
+				A001002F0000000000000001 /* BobIcon.imageset */,
+				A001001F0000000000000001 /* Preview Content */,
+				A00100140000000000000001 /* Info.plist */,
+			);
+			path = AskBobIOS;
+			sourceTree = "<group>";
+		};
+		A001001A0000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00100160000000000000001 /* AskBobIOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A001001B0000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A00100060000000000000001 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A001001C0000000000000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A00100040000000000000001 /* ChatService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A001001D0000000000000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A00100020000000000000001 /* AppModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A001001E0000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A00100080000000000000001 /* ChatScreen.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A001001F0000000000000001 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A00100120000000000000001 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00100200000000000000001 /* AskBobIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00100230000000000000001 /* Build configuration list for PBXNativeTarget "AskBobIOS" */;
+			buildPhases = (
+				A00100210000000000000001 /* Sources */,
+				A00100180000000000000001 /* Frameworks */,
+				A00100220000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AskBobIOS;
+			productName = AskBobIOS;
+			productReference = A00100160000000000000001 /* AskBobIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00100240000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A00100200000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A00100270000000000000001 /* Build configuration list for PBXProject "AskBobIOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00100170000000000000001;
+			productRefGroup = A001001A0000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00100200000000000000001 /* AskBobIOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00100220000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100110000000000000001 /* Assets.xcassets in Resources */,
+				A00100130000000000000001 /* Preview Assets.xcassets in Resources */,
+				A00100300000000000000001 /* BobIcon.imageset in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00100210000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100010000000000000001 /* AskBobIOSApp.swift in Sources */,
+				A00100030000000000000001 /* AppModel.swift in Sources */,
+				A00100050000000000000001 /* ChatService.swift in Sources */,
+				A00100070000000000000001 /* Models.swift in Sources */,
+				A00100090000000000000001 /* ChatScreen.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00100250000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A00100260000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A00100280000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AskBobIOS/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.askbob.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A00100290000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AskBobIOS/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.askbob.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00100230000000000000001 /* Build configuration list for PBXNativeTarget "AskBobIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00100280000000000000001 /* Debug */,
+				A00100290000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00100270000000000000001 /* Build configuration list for PBXProject "AskBobIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00100250000000000000001 /* Debug */,
+				A00100260000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00100240000000000000001 /* Project object */;
+}

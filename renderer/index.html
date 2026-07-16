@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AskBob-LightSimulator</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="/hljs/github.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- ── Header ─────────────────────────────────────────────── -->
+    <header>
+      <div class="header-brand">
+        <img class="header-logo" src="/assets/icon.png" alt="Bob logo" />
+        <div>
+          <div class="header-title">AskBob-LightSimulator</div>
+          <div class="header-subtitle">Powered by IBM Bob</div>
+        </div>
+      </div>
+
+      <div style="display:flex; align-items:center; gap:10px;">
+        <!-- Workspace picker -->
+        <div id="workspace-picker">
+          <button id="workspace-btn" title="Change workspace directory">📂 <span id="workspace-label">…</span></button>
+          <div id="workspace-popover" hidden>
+            <input id="workspace-input" type="text" placeholder="/path/to/your/project" spellcheck="false" />
+            <button id="workspace-apply">Apply</button>
+            <span id="workspace-error"></span>
+          </div>
+        </div>
+
+        <!-- Mode toggle -->
+        <div class="mode-toggle" role="group" aria-label="Select mode">
+          <button class="mode-btn active" data-mode="ask" id="btn-ask" title="Ask Bob a question">
+            💬 Ask
+          </button>
+          <button class="mode-btn" data-mode="plan" id="btn-plan" title="Plan with Bob">
+            🗂️ Plan
+          </button>
+        </div>
+
+        <!-- Help -->
+        <button id="help-btn" title="Show Bob CLI commands and options">? Help</button>
+
+        <!-- Clear conversation -->
+        <button id="clear-btn" title="Clear conversation">Clear</button>
+      </div>
+    </header>
+
+    <!-- ── Help modal ─────────────────────────────────────────────── -->
+    <div id="help-modal" hidden role="dialog" aria-modal="true" aria-labelledby="help-modal-title">
+      <div id="help-modal-box">
+        <div id="help-modal-header">
+          <span id="help-modal-title">Bob CLI — Commands &amp; Options</span>
+          <button id="help-modal-close" aria-label="Close help">✕</button>
+        </div>
+        <div id="help-modal-body">
+          <pre id="help-modal-content">Loading…</pre>
+        </div>
+        <div id="help-modal-footer">
+          <a href="https://bob.ibm.com" target="_blank" rel="noopener">🔗 bob.ibm.com</a>
+          <span id="help-modal-version"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Status bar ──────────────────────────────────────────── -->
+    <div id="status-bar">
+      <div id="status-indicator"></div>
+      <span id="status-text">Checking Bob Shell…</span>
+      <button id="cancel-btn" title="Cancel current request" style="display:none;">✕ Cancel</button>
+      <button id="download-btn" title="Download conversation as Markdown" disabled>⬇ Download</button>
+    </div>
+
+    <!-- ── Chat area ───────────────────────────────────────────── -->
+    <div id="chat-area" role="log" aria-live="polite" aria-label="Conversation">
+      <!-- Welcome screen shown when no messages yet -->
+      <div id="welcome">
+        <img src="/assets/icon.png" alt="Bob" width="72" height="72" style="border-radius:16px;" />
+        <h2>How can I help you today?</h2>
+        <p>
+          Switch between <strong>Ask</strong> mode to get answers and explanations,
+          or <strong>Plan</strong> mode to think through ideas and designs together.
+        </p>
+        <div class="suggestion-chips" id="suggestion-chips">
+          <button class="chip" data-prompt="Explain what this project does">Explain this project</button>
+          <button class="chip" data-prompt="What are the best practices I should follow here?">Best practices</button>
+          <button class="chip" data-prompt="Help me plan a new feature for this project">Plan a feature</button>
+          <button class="chip" data-prompt="What technologies are being used in this project?">Tech stack</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Input area ──────────────────────────────────────────── -->
+    <div id="input-area">
+      <div class="input-row">
+        <textarea
+          id="user-input"
+          placeholder="Ask Bob something… (Enter to send, Shift+Enter for new line)"
+          rows="1"
+          aria-label="Your message"
+          autocomplete="off"
+          spellcheck="true"
+        ></textarea>
+        <button id="send-btn" aria-label="Send message">Send</button>
+      </div>
+      <div class="input-hint" id="mode-hint">
+        Mode: <strong>Ask</strong> — get answers, explanations, and insights
+      </div>
+    </div>
+
+  </div><!-- /#app -->
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -94,7 +94,11 @@ sequenceDiagram
 ```
 AskBob-LightSimulator/
 ├── server.js             ← Node.js HTTP server (Bob Shell invocation, SSE streaming, static serving)
-├── package.json          ← Runtime dependencies only (no Electron)
+├── main.js               ← Legacy Electron entry point (kept for reference)
+├── preload.js            ← Electron preload script (kept for reference)
+├── probe.js              ← Diagnostic / connectivity probe script
+├── package.json          ← Runtime dependencies
+├── package-lock.json     ← Locked dependency tree
 ├── .env.example          ← Environment variable template
 ├── .gitignore
 ├── README.md             ← This file
@@ -108,14 +112,28 @@ AskBob-LightSimulator/
 │   └── app.js            ← UI logic (fetch/SSE, history, cancel, download)
 ├── scripts/
 │   ├── start.sh          ← Auto-install + launch server in background; prints URL
-│   └── stop.sh           ← Graceful shutdown via PID file
+│   ├── stop.sh           ← Graceful shutdown via PID file
+│   └── github-push.sh    ← Helper script to commit and push to GitHub
 ├── Docs/
 │   ├── Architecture.md   ← Mermaid architecture diagrams
-│   └── Quickstart.md     ← Setup & usage guide
+│   ├── Quickstart.md     ← Setup & usage guide
+│   └── iPhoneDeployment.md ← Physical iPhone sideloading and deployment guide
 ├── ios/
-│   └── AskBobIOS/        ← Native iOS app (Xcode project, SwiftUI source, assets)
-├── input/                ← (reserved)
-└── output/               ← (reserved)
+│   └── AskBobIOS/        ← Native iOS app (Xcode project + SwiftUI source)
+│       ├── AskBobIOS.xcodeproj/
+│       └── AskBobIOS/
+│           ├── AskBobIOSApp.swift   ← App entry point
+│           ├── Models/
+│           │   └── Models.swift     ← Data models (ChatMessage, ChatMode, etc.)
+│           ├── Services/
+│           │   └── ChatService.swift ← SSE streaming + backend API calls
+│           ├── ViewModels/
+│           │   └── AppModel.swift   ← ObservableObject app state
+│           ├── Views/
+│           │   └── ChatScreen.swift ← Main chat UI (bubble list, input bar, sheets)
+│           └── Assets.xcassets/     ← App icons and image assets
+├── input/                ← Input documents (processed recursively)
+└── output/               ← Generated output documents (timestamped)
 ```
 
 ---
